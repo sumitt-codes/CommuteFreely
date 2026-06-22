@@ -1,0 +1,18 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="700" rx="24" fill="#FFFDF7"/>
+  <rect x="64" y="64" width="1072" height="572" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="96" y="122" fill="#0F172A" font-family="Inter, sans-serif" font-size="36" font-weight="700">
+    Hyderabad Metro Map (Demo)
+  </text>
+  <line x1="220" y1="220" x2="720" y2="220" stroke="#2563EB" stroke-width="14" stroke-linecap="round"/>
+  <line x1="520" y1="220" x2="900" y2="440" stroke="#22C55E" stroke-width="14" stroke-linecap="round"/>
+  <line x1="520" y1="220" x2="520" y2="520" stroke="#DC2626" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="220" cy="220" r="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="6"/>
+  <circle cx="520" cy="220" r="14" fill="#FFFFFF" stroke="#0F172A" stroke-width="6"/>
+  <circle cx="720" cy="220" r="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="6"/>
+  <circle cx="900" cy="440" r="12" fill="#FFFFFF" stroke="#22C55E" stroke-width="6"/>
+  <circle cx="520" cy="520" r="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="6"/>
+  <text x="194" y="258" fill="#334155" font-family="Inter, sans-serif" font-size="20">Miyapur</text>
+  <text x="486" y="258" fill="#334155" font-family="Inter, sans-serif" font-size="20">Ameerpet</text>
+  <text x="688" y="258" fill="#334155" font-family="Inter, sans-serif" font-size="20">Nagole</text>
+</svg>
